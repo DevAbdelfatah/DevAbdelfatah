@@ -2,6 +2,8 @@
 
 **Security tooling developer.** I build the tools I use to look at attack surfaces: a Python CLI that audits DNS, TLS and HTTP posture, and a browser analyzer that flags risky links without sending them anywhere.
 
+[Preview my profile on UQuick](https://uquick.online/p/debo)
+
 I work on the defensive side. No exploit payloads, no brute force, no evasion - tools that say what is exposed and why it matters.
 
 ---
